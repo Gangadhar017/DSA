@@ -1,6 +1,5 @@
 package Lec30;
 
-import Lec30.LinkedList.Node;
 
 public class LinkedList {
 	class Node {
